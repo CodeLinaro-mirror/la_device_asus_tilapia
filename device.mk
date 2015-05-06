@@ -19,6 +19,10 @@ PRODUCT_PACKAGES := \
     rild \
     BasicSmsReceiver
 
+# http://b/15193147
+# TODO(danalbert): Remove this once stlport is dead and gone.
+PRODUCT_PACKAGES +=  libstlport
+
 PRODUCT_COPY_FILES := \
     device/asus/tilapia/fstab.grouper:root/fstab.grouper \
     device/asus/tilapia/init.recovery.tilapia.rc:root/init.recovery.grouper.rc \
